@@ -58,7 +58,7 @@
                 "name": "Will the app work on a machine with no internet at all?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Tracking, exports, PDF invoices, and licence validation work offline. Windows checks workforcetimetracker.com/version.json for updates, normally no more than once every four hours; manual checks can run sooner. Mac has a manual check in About. Settings has no update-check off switch; use your organization's network policy for air-gapped deployments."
+                    "text": "Yes. Tracking, exports, PDF invoices, and licence validation work offline. By default the app checks for updates once when it opens. You can turn off automatic checks and installation in Settings. Manual checks and downloads still use the network."
                 }
             },
             {
@@ -151,7 +151,7 @@
 <div class="container">
     <div class="honesty">
         <p><strong>Network footprint:</strong> time tracking and licence validation work without a server.</p>
-        <p>Windows checks <code>https://workforcetimetracker.com/version.json</code> for updates, normally no more than once every four hours; manual checks can run sooner. Mac has a manual check in About. Update downloads make further network requests. Settings has no update-check off switch, so enforce an air-gap policy at the operating system or network boundary. Licence signatures are validated locally.</p>
+        <p>By default both platforms check <code>https://workforcetimetracker.com/version.json</code> once when the app opens. In Settings, users can turn off automatic checks and installation. Manual checks and update downloads still use the network. For an air-gapped deployment, enforce egress controls at the operating system or network boundary. Licence signatures are validated locally.</p>
     </div>
 </div>
 
@@ -187,7 +187,7 @@
             <div class="card">
                 <span class="pill warn">Optional</span>
                 <h3>Version check</h3>
-                <p>Windows normally checks <code>workforcetimetracker.com/version.json</code> no more than once every four hours; manual checks can run sooner. Use operating-system or network policy if your environment forbids egress. Offline tracking remains available with an active trial or licence.</p>
+                <p>Turn off automatic update checks in Settings to prevent requests when the app opens. Use operating-system or network policy if your environment forbids egress. Offline tracking remains available with an active trial or licence.</p>
             </div>
         </div>
     </div>
@@ -230,7 +230,7 @@
         <h2>Common questions about offline / air-gap operation</h2>
         <details>
             <summary>Will the app work on a machine with no internet at all?</summary>
-            <p>Yes. Tracking, exports, PDF invoices, and licence validation work offline. Windows checks <code>workforcetimetracker.com/version.json</code> for updates, normally no more than once every four hours; manual checks can run sooner. Mac has a manual check in About. Settings has no update-check off switch; use your organisation's network policy for air-gapped deployments.</p>
+            <p>Yes. Tracking, exports, PDF invoices, and licence validation work offline. You can turn off launch-time update checks in Settings. Manual checks and downloads still use the network when you select them.</p>
         </details>
         <details>
             <summary>How is the licence validated if there is no internet?</summary>

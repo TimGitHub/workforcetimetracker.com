@@ -97,6 +97,11 @@ test('all structured data parses; breadcrumb and FAQ entities have required fiel
 test('release metadata and platform downloads agree with the update manifest', () => {
     const manifest = JSON.parse(read('version.json').replace(/^\uFEFF/, ''));
     assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
+    assert.equal(manifest.macos.version, manifest.version);
+    assert.ok(manifest.windows_update.size > 0);
+    assert.match(manifest.windows_update.sha256, /^[a-f0-9]{64}$/);
+    assert.match(manifest.windows_update.signature, /^[A-Za-z0-9+/]+={0,2}$/);
+    assert.match(manifest.windows_update.expires_utc, /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/);
     const application = Array.from(read('index.html').matchAll(
         /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
     match => JSON.parse(match[1])).find(data => data['@type'] === 'SoftwareApplication');
@@ -109,6 +114,8 @@ test('release metadata and platform downloads agree with the update manifest', (
             assert.equal(application.downloadUrl, expected);
             assert.equal(manifest.download_url, `${origin}/${filename}`);
             assert.ok(existsSync(join(root, filename)), 'Missing Windows auto-update ZIP');
+        } else {
+            assert.ok(existsSync(join(root, filename)), 'Missing verified alpha DMG');
         }
     }
     assert.ok(read('updates.html').includes(`<h2>v${manifest.version}</h2>`));
@@ -122,8 +129,9 @@ test('guide and network disclosures do not promise nonexistent controls or Mac c
     assert.match(guide, /\.screenshot img \{[\s\S]*?max-width:\s*100%/);
     assert.doesNotMatch(guide, /<img[^>]+style="[^"]*max-width:\s*\d+px/);
     assert.doesNotMatch(guide, /\bv\d+\.\d+\.\d+\b|Workforce Timetracker/i);
-    for (const file of ['guide.html', 'index.html', 'offline-time-tracker.html']) {
-        assert.doesNotMatch(read(file), /(?:can be disabled|Disable it) in Settings/i, file);
+    assert.ok(guide.includes('Automatically check for updates when the app opens'));
+    for (const file of ['guide.html', 'index.html', 'offline-time-tracker.html', 'privacy.html']) {
+        assert.doesNotMatch(read(file), /no update-check off switch|once every four hours/i, file);
     }
 });
 

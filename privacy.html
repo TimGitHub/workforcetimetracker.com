@@ -59,10 +59,10 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 23 October 2026</p>
+    <p class="updated">Last updated: 1 December 2026</p>
 
     <h2>Summary</h2>
-    <p>Workforce Time Tracker stores time entries and customer data locally on your computer. We do not collect, transmit, or store those app data files on our servers. A separate optional version check may contact workforcetimetracker.com, and licensing or support may involve commercial contact data handled under this policy.</p>
+    <p>Workforce Time Tracker keeps time entries and customer data in your chosen data folder and does not send those files to us. If you choose a folder managed by a sync provider, that provider may synchronize its contents. Update requests use the network separately, as explained below.</p>
 
     <h2>Data Collection</h2>
     <p>The application does not collect usage data or time-entry content. Specifically:</p>
@@ -71,17 +71,21 @@
         <li>No time-entry content or customer list is transmitted</li>
         <li>No usage data is collected</li>
         <li>No cookies are used (the app is a desktop application)</li>
-        <li>No internet connection is required to use the app; the optional version check can be disabled</li>
+        <li>No internet connection is required for tracking or licence validation</li>
     </ul>
 
     <h2>Local Data Storage</h2>
-    <p>The app stores the following files in the same folder as the executable:</p>
+    <p>The app stores the following files in the folder beside the Windows executable, in the app's macOS Application Support folder, or in your chosen data folder:</p>
     <ul>
         <li><strong>timeentries.json</strong> — Your time tracking entries</li>
         <li><strong>settings.json</strong> — Your preferences (display name, theme, rate, etc.)</li>
         <li><strong>customers.json</strong> — Your client list</li>
     </ul>
     <p>You have full control over these files. You can view, edit, back up, or delete them at any time.</p>
+
+    <h2>Application updates</h2>
+    <p>By default, the app requests the public update manifest once when it opens. Eligible Windows installations may also download a verified update. Automatic checks and installation can be turned off in Settings. Choosing to check manually or download an update still uses the network.</p>
+    <p>Update requests do not include time entries, licence keys, cookies, or app-generated device identifiers. GitHub Pages and the services that deliver or protect the website receive standard connection information, such as the IP address and the requested page or file, to deliver the service. This is separate from application usage analytics, which the app does not collect. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
 
     <h2>Website Analytics and Downloads</h2>
     <p>The website is separate from the desktop application. It uses <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> for aggregate page-view and performance reporting without analytics cookies. Reports can exclude detected bots and may be sampled; they are not a count of verified people. Browser privacy tools may prevent reporting.</p>
@@ -95,14 +99,14 @@
     <p>If you purchase a license, payment is processed by our payment partner. Their privacy policies govern the payment transaction. We receive only your email address and organization name to generate your license key.</p>
 
     <h2>Third Parties</h2>
-    <p>The application does not send data to, or receive data from, any third-party service. It does not call any external API, including Salesforce, Microsoft Dynamics 365, Jira, ServiceNow, Zendesk, Asana, Linear, Monday.com, or any other platform.</p>
+    <p>Time tracking does not connect to CRM or project management APIs. Hosting providers deliver the update requests described above. If you choose a third-party sync folder, consult that provider's privacy terms.</p>
     <p>The "auto-detect" feature reads only the title of the active foreground window on your own machine (a standard operating-system call) to suggest a customer or case name. The window title never leaves your computer.</p>
 
     <h2>Children's Privacy</h2>
     <p>This product is intended for professional business use and is not directed at children under 16.</p>
 
     <h2>Changes</h2>
-    <p>If we change this policy, we will update this page. Since the app collects no data, meaningful changes are unlikely.</p>
+    <p>If we change how the application or its update service handles data, we will update this page.</p>
 
     <h2>Contact</h2>
     <p>Privacy questions: <a href="mailto:privacy@workforcetimetracker.com">privacy@WorkforceTimeTracker.com</a></p>

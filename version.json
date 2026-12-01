@@ -1,1 +1,13 @@
-{"version":"1.9.4","download_url":"https://workforcetimetracker.com/WorkforceTimeTracker_v1.9.4_win-x64.zip"}
+{
+  "version": "1.9.5",
+  "download_url": "https://workforcetimetracker.com/WorkforceTimeTracker_v1.9.5_win-x64.zip",
+  "windows_update": {
+    "size": 81263357,
+    "sha256": "addbaac8403f2ffedd2310a8dbbf5ad895fe4c078e0e5f7593e10b4279060233",
+    "signature": "FMcvMK9BFKreX2KBab6Sj0IvqDeAcoQgPdhkuGQ6cV7EcoTRNI9+DlITYBriZCaz4mo/7/40pKBNPjQ+6VWW0LehSr7f12sqcDAeD1muudsSkZWI4bri0MiozhU9YegYKcdt+xG2y5oYMqpVDLxWyvbdZlA5gXCIQ2D2HLrMTt60oI0xSXyabXfWpkXGiwU7Vm9hDCALyJgZCJmroqEmUSfotbCgE/laNHfmmoSf2oPZKj0ATvCt2yZ5ezLglyPIS6yto0f6cocuV/2tbSWXJ2GreDe8eqCHLJZ0zoGW7krNGLEleMDpHdfxldqYNuVaqIqEuma1Rj92AjO6x3z6CitJlCuJEIF03soZ50Ry0wLN7M2nLqav/8n6Ukm5umccfKlb0Cdl6TYR/Je6xRjWAU0Gr091tllCgYSQ+AvulrekwrdoYuoiwDEF5jrvwNVkYlmYoXqv2keSQnu3KPsmAle5bCRDGXQ5XHgCvoTTPFjNrZ2bobTpikIoKE0RLELY",
+    "expires_utc": "2026-12-15T21:18:34Z"
+  },
+  "macos": {
+    "version": "1.9.5"
+  }
+}

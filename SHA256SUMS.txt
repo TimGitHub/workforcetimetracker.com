@@ -1,0 +1,2 @@
+0409144f93e35fc27d57bd34f51decdf65036c3b87e5d4e3180e1823880028f3  WorkforceTimeTracker_v1.9.5_win-x64.zip
+1db549e9e9a5aecb0a9acdb7ec6448f0b54037970aa192cf405baf376eb620a3  WorkforceTimeTracker_v1.9.5_macos-arm64.dmg

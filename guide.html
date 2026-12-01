@@ -403,11 +403,16 @@
     <h3>Backup</h3>
     <p>Close the app before copying your data folder to a safe location. When moving between Windows and macOS, install the matching platform's application and transfer the data files, not the executable. Keep backups private: settings can contain personal details and your licence key.</p>
 
+    <h3>Updating an existing installation</h3>
+    <p>Stop and save any running timer, quit the app, and back up your data folder first. On Windows, unzip the update into a separate folder and replace only <code>WorkforceTimeTracker.exe</code> in the folder you already use. Do not delete the old folder or move to the new one: your history is next to the executable by default. On Mac, replace only the application bundle. If you use a shared folder, leave the shared data and its configuration in place.</p>
+    <p>The app checks once when it opens by default. In Settings, turn off <strong>Automatically check for updates when the app opens</strong> to disable automatic checks and installation on this device. You can still check manually from About. Eligible local Windows installations prepare verified updates in the background and install only when you explicitly quit with no active or recoverable timer or unsaved entries. A previous executable is kept for recovery. Mac installation stays manual.</p>
+
     <h3>Data format</h3>
     <p>Files are standard JSON and can be opened in any text editor. This ensures your data is never locked in a proprietary format.</p>
+    <p>If a sync conflict prevents saving, use Settings to export a separate JSON copy. Reloading the disk copy will not overwrite the saved file. You can import the copy to recover new entries, and any entries with the same ID are left unchanged.</p>
 
     <div class="callout callout-note">
-        <strong>Privacy:</strong> Time entries, client names, and settings are stored in your selected data folder. Choosing a folder managed by a sync provider lets that provider synchronize the files. Windows checks <code>workforcetimetracker.com/version.json</code> for updates, normally no more than once every four hours; manual checks can run sooner. On macOS, About provides a manual update check. Downloading an update makes a further network request. There is no update-check off switch in Settings. Licence signatures are validated locally.
+        <strong>Privacy:</strong> Time entries, client names, and settings are stored in your selected data folder. Choosing a folder managed by a sync provider lets that provider synchronize the files. Update checks and automatic Windows downloads contact <code>workforcetimetracker.com</code> without sending time entries, licence details, or an app-generated device ID. The hosting service receives standard connection information such as IP addresses. See the <a href="privacy.html">privacy notice</a>. Licence signatures are validated locally.
     </div>
 
     <!-- LICENSING -->
@@ -417,12 +422,11 @@
 
     <h3>Activating a licence</h3>
     <ol>
-        <li>Purchase a licence at <a href="https://workforcetimetracker.com/#pricing">workforcetimetracker.com</a></li>
-        <li>You will receive a licence key via email</li>
-        <li>Open Settings in the application</li>
-        <li>Enter your licence key in the Licence field</li>
-        <li>Click Save — the licence is validated locally using cryptographic verification</li>
+        <li>If you don't have a key, request a licence at <a href="https://workforcetimetracker.com/#pricing">workforcetimetracker.com</a>.</li>
+        <li>Choose <strong>Activate licence</strong> in the Windows More menu or on the Mac main window. On first launch, you can choose <strong>I already have a licence</strong>.</li>
+        <li>Paste the key from your email and click <strong>Activate licence</strong>. Wait for the confirmation.</li>
     </ol>
+    <p>Activation happens on your device. It doesn't move or erase your time entries. If a replacement key is rejected, any current licence remains unchanged.</p>
 
     <h3>Expiration and renewal</h3>
     <p>When a subscription expires, a 14-day grace period begins. After the grace period, renew to continue licensed actions such as starting new sessions and exporting. Expiration does not delete your stored time entries.</p>
