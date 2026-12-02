@@ -3,7 +3,7 @@
  *
  * Adds an always-visible install button in the bottom-left corner of every page on
  * workforcetimetracker.com. Clicking opens a small popover with two options: Windows
- * (.zip via the /download/windows.html interstitial) and macOS (.dmg, alpha, via the
+ * (.zip via the /download/windows.html interstitial) and macOS (.dmg, beta, via the
  * /download/mac.html interstitial). The user's OS is auto-detected and highlighted as
  * the recommended option.
  *
@@ -77,7 +77,7 @@
         '#install-cta-pop .install-cta-opt-title{display:block;font-size:13px;font-weight:600;color:#fafafa;}',
         '#install-cta-pop .install-cta-opt-meta{display:block;font-size:11px;color:#a1a1aa;margin-top:2px;}',
         '#install-cta-pop .install-cta-opt-tag{display:inline-block;background:#0891B2;color:#ffffff;font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;margin-left:6px;vertical-align:1px;}',
-        '#install-cta-pop .install-cta-opt-tag.alpha{background:#F59E0B;color:#0A0A0A;}',
+        '#install-cta-pop .install-cta-opt-tag.beta{background:#F59E0B;color:#0A0A0A;}',
         '#install-cta-pop .install-cta-foot{font-size:11px;color:#a1a1aa;padding:6px 8px 2px;text-align:center;}',
         '#install-cta-pop .install-cta-foot a{color:#22D3EE;text-decoration:none;}',
         '#install-cta-pop .install-cta-foot a:hover,#install-cta-pop .install-cta-foot a:focus-visible{text-decoration:underline;outline:none;}',
@@ -122,7 +122,7 @@
         '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04a4.62 4.62 0 0 1 2.2-3.88 4.73 4.73 0 0 0-3.73-2.02c-1.57-.16-3.07.93-3.87.93-.81 0-2.04-.91-3.36-.88a4.97 4.97 0 0 0-4.18 2.55c-1.79 3.1-.46 7.69 1.28 10.2.85 1.23 1.86 2.61 3.18 2.56 1.29-.05 1.77-.83 3.32-.83 1.54 0 1.98.83 3.33.8 1.38-.02 2.25-1.24 3.08-2.48a10.95 10.95 0 0 0 1.4-2.86 4.46 4.46 0 0 1-2.65-4.09zM14.5 4.7a4.55 4.55 0 0 0 1.04-3.27 4.62 4.62 0 0 0-3 1.55 4.31 4.31 0 0 0-1.07 3.15 3.83 3.83 0 0 0 3.03-1.43z"/></svg>',
         '</span>',
         '<span class="install-cta-opt-body">',
-        '<span class="install-cta-opt-title">macOS' + macRecText + '<span class="install-cta-opt-tag alpha">ALPHA</span></span>',
+        '<span class="install-cta-opt-title">macOS' + macRecText + '<span class="install-cta-opt-tag beta">BETA</span></span>',
         '<span class="install-cta-opt-meta">.dmg &middot; Apple Silicon (arm64)</span>',
         '</span>',
         '</a>',

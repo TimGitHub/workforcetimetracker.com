@@ -34,7 +34,7 @@ download-request behavior, and counter-history calculations.
   The shared script requests the file once; it cannot detect completed transfers.
 - Preserve legacy URLs and binaries for existing bookmarks and desktop update clients.
   Direct requests for those website-hosted binaries bypass GitHub release counters.
-- The public Windows build is unsigned; Mac is an Apple Silicon alpha and is not
+- The public Windows build is unsigned; Mac is an Apple Silicon beta and is not
   Apple-notarized. Do not advertise unavailable signed installers or bypass an
   organisation's device policies.
 

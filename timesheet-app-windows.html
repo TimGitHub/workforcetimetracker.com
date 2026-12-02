@@ -76,7 +76,7 @@
             {
                 "@type": "Question",
                 "name": "What about SmartScreen on first launch?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Until the binary accumulates enough downloads to be Windows-trusted, SmartScreen may show a 'More info' dialog on first launch. Click 'More info' then 'Run anyway'. One-time per machine. We are working towards full code-signing as sales fund the EV certificate." }
+                "acceptedAnswer": { "@type": "Answer", "text": "The current Windows executable is unsigned, so SmartScreen may warn on launch. A trusted code-signing certificate identifies the publisher, but SmartScreen can still warn about a new file without established reputation. Follow your organisation's security policy." }
             }
         ]
     }
@@ -119,7 +119,7 @@
         <h1>The <span class="gradient">timesheet app for Windows</span><br>that fits on a USB stick</h1>
         <p class="lede">Single self-contained .exe (~70 MB). No installer, no admin rights, no .NET runtime to install. Runs from anywhere you can write to. Tray + auto-start, idle prompt, branded PDF invoices, multi-device sync via your own folder.</p>
         <div class="hero-actions"><a href="/download/windows.html" class="btn btn-primary">Download for Windows</a><a href="/timesheet-app-mac.html" class="btn btn-secondary">Looking for Mac?</a></div>
-        <p class="hero-note">14-day free trial. No account or credit card. Windows 10/11 (64-bit); macOS 13+ on Apple Silicon (alpha).</p>
+        <p class="hero-note">14-day free trial. No account or credit card. Windows 10/11 (64-bit); macOS 13+ on Apple Silicon (beta).</p>
         <div class="meta">
             <span>Windows 10/11 (64-bit)</span>
             <span>Portable .exe</span>
@@ -131,7 +131,7 @@
 
 <div class="container">
     <div class="honesty">
-        <p><strong>First-launch note:</strong> until the binary accumulates enough downloads to be Windows-trusted, SmartScreen may show a "More info" dialog on first launch.</p>
+        <p><strong>First-launch note:</strong> Windows SmartScreen may warn when you open the downloaded app. The warning can recur for a new build.</p>
         <p>The current public build is unsigned. Review the source of the download and your organisation's security policy before running it. If your device is managed, ask your IT team rather than bypassing its controls.</p>
     </div>
 </div>
@@ -226,7 +226,7 @@
         </details>
         <details>
             <summary>What about SmartScreen on first launch?</summary>
-            <p>Until the binary accumulates enough downloads to be Windows-trusted, SmartScreen may show a "More info" dialog on first launch. Click "More info" then "Run anyway". One-time per machine. We are working towards full code-signing as sales fund the EV certificate.</p>
+            <p>The current Windows executable is unsigned, so SmartScreen may warn on launch. A trusted code-signing certificate identifies the publisher, but <a href="https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation">SmartScreen can still warn about files without established reputation</a>. Follow your organisation's security policy.</p>
         </details>
     </div>
 </section>

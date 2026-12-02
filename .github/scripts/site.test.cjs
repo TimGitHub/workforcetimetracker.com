@@ -115,7 +115,7 @@ test('release metadata and platform downloads agree with the update manifest', (
             assert.equal(manifest.download_url, `${origin}/${filename}`);
             assert.ok(existsSync(join(root, filename)), 'Missing Windows auto-update ZIP');
         } else {
-            assert.ok(existsSync(join(root, filename)), 'Missing verified alpha DMG');
+            assert.ok(existsSync(join(root, filename)), 'Missing verified beta DMG');
         }
     }
     assert.ok(read('updates.html').includes(`<h2>v${manifest.version}</h2>`));
@@ -133,6 +133,16 @@ test('guide and network disclosures do not promise nonexistent controls or Mac c
     for (const file of ['guide.html', 'index.html', 'offline-time-tracker.html', 'privacy.html']) {
         assert.doesNotMatch(read(file), /no update-check off switch|once every four hours/i, file);
     }
+});
+
+test('current Mac downloads advertise beta without implying that Gatekeeper warnings are resolved', () => {
+    const guide = read('mac.html');
+    const download = read('download/mac.html');
+    assert.match(read('index.html'), /Download for Mac \(beta\)/);
+    assert.match(read('assets/install-cta.js'), /install-cta-opt-tag beta">BETA</);
+    assert.match(download, /on Apple Silicon \(beta\)/);
+    assert.match(guide, /same build now offered as the beta/);
+    assert.match(download, /not Apple-notarized/);
 });
 
 test('landing pages have crawlable breadcrumbs, main landmarks and above-fold downloads', () => {

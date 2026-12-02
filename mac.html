@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mac Install Guide &amp; Alpha Status | Workforce Time Tracker</title>
-    <meta name="description" content="Install the Workforce Time Tracker alpha on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
+    <title>Mac Install Guide &amp; Beta Status | Workforce Time Tracker</title>
+    <meta name="description" content="Install the Workforce Time Tracker beta on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
     <meta name="keywords" content="mac time tracker, macos time tracker, offline mac time tracker, salesforce time tracker mac, dynamics time tracker mac, ad-hoc signed mac app gatekeeper">
     <meta name="author" content="Workforce Time Tracker">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="theme-color" content="#0891B2">
     <link rel="canonical" href="https://workforcetimetracker.com/mac.html">
 
-    <meta property="og:title" content="Mac Install Guide &amp; Alpha Status | Workforce Time Tracker">
-    <meta property="og:description" content="Install the Workforce Time Tracker alpha on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
+    <meta property="og:title" content="Mac Install Guide &amp; Beta Status | Workforce Time Tracker">
+    <meta property="og:description" content="Install the Workforce Time Tracker beta on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://workforcetimetracker.com/mac.html">
     <meta property="og:site_name" content="Workforce Time Tracker">
@@ -21,8 +21,8 @@
     <meta property="og:image:height" content="630">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mac Install Guide &amp; Alpha Status | Workforce Time Tracker">
-    <meta name="twitter:description" content="Install the Workforce Time Tracker alpha on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
+    <meta name="twitter:title" content="Mac Install Guide &amp; Beta Status | Workforce Time Tracker">
+    <meta name="twitter:description" content="Install the Workforce Time Tracker beta on Apple Silicon Macs. Check macOS requirements, Gatekeeper notes, optional Accessibility permission and local data.">
     <meta name="twitter:image" content="https://workforcetimetracker.com/og-image.png">
 
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -96,13 +96,13 @@
         p, li { color: var(--text); margin-bottom: 8px; }
         ul, ol { padding-left: 24px; margin-bottom: 12px; }
 
-        .alpha-box {
+        .beta-box {
             background: rgba(245, 158, 11, 0.10);
             border: 1px solid rgba(245, 158, 11, 0.5);
             border-radius: 10px; padding: 16px 20px; margin: 16px 0 24px;
         }
-        .alpha-box h3 { margin-top: 0; color: var(--amber); }
-        .alpha-box ul { margin-bottom: 0; }
+        .beta-box h3 { margin-top: 0; color: var(--amber); }
+        .beta-box ul { margin-bottom: 0; }
 
         .step-card {
             background: var(--card); border: 1px solid var(--border);
@@ -181,17 +181,18 @@
 
 <section class="hero">
     <div class="container">
-        <div class="hero-badge">MACOS ALPHA</div>
+        <div class="hero-badge">MACOS BETA</div>
         <h1>Running Workforce Time Tracker on macOS</h1>
-            <p>The Mac client remains <strong>alpha</strong>, released alongside Windows with the same licence and data services. It uses native window controls and its own layout; Windows compact view and the More menu are not available on Mac. Both clients can use the same shared-data folder managed by your chosen sync provider.</p>
+        <p>The Mac client is in <strong>beta</strong>, with the same licence and data services as Windows. It uses its own layout and native window controls. Windows compact view and the More menu are not available on Mac.</p>
+        <p>The current download may still show “Alpha” inside the app. It is the same build now offered as the beta; there is no separate installer.</p>
     </div>
 </section>
 
 <section class="body">
     <div class="container">
 
-        <div class="alpha-box">
-            <h3>What "alpha" means here</h3>
+        <div class="beta-box">
+            <h3>What "beta" means here</h3>
             <ul>
                 <li><strong>Core workflow:</strong> tracking, customer pick, week calendar, idle prompt, PDF invoicing, CSV import all work on Mac.</li>
                 <li><strong>One license:</strong> the same activation key works on Windows and Mac.</li>
@@ -225,13 +226,13 @@
 
         <div class="step-card">
             <h3><span class="step-number">3</span>Approve the first launch (Gatekeeper)</h3>
-            <p>The first time you open the app, macOS will refuse to run it because it is not Apple-notarized. This is normal for ad-hoc-signed builds.</p>
+            <p>Gatekeeper may block the first launch because the beta is ad-hoc signed, not Apple-notarized. Only approve the official download if your organisation's security policy allows it.</p>
             <ol>
                 <li>Right-click <strong>Workforce Time Tracker.app</strong> in your Applications folder, then choose <strong>Open</strong>.</li>
                 <li>Click <strong>Open</strong> in the dialog that appears.</li>
                 <li>If macOS still refuses, open <strong>System Settings &rarr; Privacy &amp; Security</strong>. Scroll to the bottom - you will see "Workforce Time Tracker was blocked..." with an <strong>Open Anyway</strong> button. Click it, then re-launch the app.</li>
             </ol>
-            <p>You only need to do this once. After approval, future launches work normally.</p>
+            <p>You may need to approve a new download again. On a managed Mac, ask your IT team if your organisation blocks the app.</p>
         </div>
 
         <div class="step-card">
@@ -254,24 +255,22 @@
         <h2>One license, both platforms</h2>
         <p>Your license key activates the same on macOS and Windows. There is no separate Mac SKU and no extra cost for cross-platform use.</p>
 
-        <h2>Reporting alpha bugs</h2>
+        <h2>Reporting beta bugs</h2>
         <p>Send a short note to <a href="mailto:support@workforcetimetracker.com">support@workforcetimetracker.com</a> with:</p>
         <ul>
             <li>macOS version (Apple menu &rarr; About This Mac)</li>
-            <li>Workforce Time Tracker version (shown in the title bar - look for "ALPHA - macOS")</li>
+            <li>Workforce Time Tracker version (shown under About)</li>
             <li>Steps to reproduce</li>
             <li>What you expected vs what happened</li>
         </ul>
         <p>Optional but very helpful: attach <code>~/Library/Application Support/WorkforceTimeTracker/settings.json</code> with any sensitive bits redacted.</p>
 
-        <h2>When does it stop being alpha?</h2>
-        <p>The Mac build moves from alpha to stable when:</p>
+        <h2>What still needs to happen before a stable release?</h2>
         <ul>
-            <li>The Apple Developer Program subscription is in place (notarized builds, no Gatekeeper hoops)</li>
-            <li>Login Item registration has been verified by users on macOS 13, 14 and 15</li>
-            <li>At least 25 unique installs have run for 14+ days without an unhandled crash report</li>
+            <li>Developer ID signing and Apple notarization are in place, and the website download has passed a first-launch test with default security settings.</li>
+            <li>Independent testers have verified installation, tracking, and key Mac behaviours such as launch at login on supported versions.</li>
         </ul>
-        <p>There is no committed date for the next Mac release. Check the <a href="/updates.html">release notes</a> for published changes; the Mac download remains labelled alpha until these criteria are met.</p>
+        <p>There is no committed date for a stable Mac release. Check the <a href="/updates.html">release notes</a> for published changes.</p>
 
         <p style="margin-top: 32px;">
             <a href="/#download" class="btn btn-primary">Back to downloads</a>

@@ -39,4 +39,4 @@ jobs:
             "WorkforceTimeTracker_${RELEASE_TAG}_macos-arm64.dmg" \
             SHA256SUMS.txt --verify-tag \
             --title "Workforce Time Tracker $RELEASE_TAG" \
-            --notes 'Single-key licence activation, safer recovery, and optional startup update checks. macOS remains alpha and is not Apple-notarized. See https://workforcetimetracker.com/updates.html for details.'
+            --notes 'Single-key licence activation, safer recovery, and optional startup update checks. macOS remains beta and is not Apple-notarized. See https://workforcetimetracker.com/updates.html for details.'
