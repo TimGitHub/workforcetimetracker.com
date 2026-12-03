@@ -202,6 +202,8 @@ test('purchase guidance does not treat a visit as payment and separates support 
     assert.match(home, /Contributions are optional and do not activate a licence/);
     assert.doesNotMatch(home, /Billed monthly\. Cancel anytime/);
     for (const html of [home, thanks]) {
+        assert.match(html, /href="mailto:sales@workforcetimetracker\.com\?subject=Buy%20Me%20a%20Coffee%20licence%20enquiry"/);
+        assert.match(html, /we'll confirm the details before you pay/);
         assert.doesNotMatch(html, /href=["']https:\/\/(?:checkout\.stripe\.com|buy\.stripe\.com|(?:www\.)?buymeacoffee\.com)\//i);
     }
 });
