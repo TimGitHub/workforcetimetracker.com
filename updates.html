@@ -150,6 +150,34 @@
 
     <article class="release">
         <div class="release-head">
+            <h2>v1.9.6</h2>
+            <span class="date">December 14, 2026</span>
+            <span class="pill major">Windows + macOS beta</span>
+        </div>
+        <p class="headline">Resilient offline licensing, always-open data exports, lossless sync conflict merge, and one-click Windows updates.</p>
+        <div class="group">
+            <h4 class="improved">Improved</h4>
+            <ul>
+                <li><em>One-click Update &amp; Restart on Windows.</em> Verified updates download in the background (opt out anytime in Settings) and can be applied with one click or automatically when you quit, including from standard Windows 11 Desktop/Documents folders and synced-data setups.</li>
+                <li><em>Forgiving licence key activation.</em> Paste directly from email even with line wraps, quotes, invisible characters, or surrounding text. Valid signed licences stay unlocked across OS updates and multi-device sync folders, and live-sync across devices.</li>
+                <li><em>Always-accessible exports.</em> Viewing, copying, backing up, and exporting stored time entries (Excel, CSV, and JSON) always remain available on both Windows and macOS, even after a trial or licence expires.</li>
+                <li><em>One-click Merge &amp; save for sync conflicts.</em> When two devices write to a shared folder, you can merge entries from both devices without losing work while keeping a pre-merge backup.</li>
+                <li><em>Faster bulk saves and crash-safe durability.</em> Week submission, approvals, and Clockify imports save in a single fsynced atomic write, and settings automatically recover from backup if a write is interrupted.</li>
+            </ul>
+        </div>
+        <div class="group">
+            <h4 class="fixed">Fixed</h4>
+            <ul>
+                <li>Changing the export date format no longer hides newly tracked entries from Today's Log or daily goals.</li>
+                <li>Submitted and approved (locked) entries can no longer be deleted from Today's Log or Clear Day.</li>
+                <li>Currency symbols, case-insensitive per-client rates and project budgets, and invoicing for per-client rates now stay consistent across the main window, Settings, Excel, CSV, and PDF invoices.</li>
+                <li>The macOS beta now displays Beta inside the app and adds Licence status and activation directly in Settings.</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="release">
+        <div class="release-head">
             <h2>v1.9.5</h2>
             <span class="date">December 1, 2026</span>
             <span class="pill">Windows + macOS beta</span>
