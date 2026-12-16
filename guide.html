@@ -398,13 +398,14 @@
         <li><code>settings.json</code> — User preferences, display name, hourly rate, licence key</li>
         <li><code>customers.json</code> — Client name list</li>
         <li><code>orgsettings.json</code> &mdash; Edition and organisation preferences</li>
+        <li><code>license.json</code> &mdash; Durable local backup of your activated licence key</li>
     </ul>
 
     <h3>Backup</h3>
     <p>Close the app before copying your data folder to a safe location. When moving between Windows and macOS, install the matching platform's application and transfer the data files, not the executable. Keep backups private: settings can contain personal details and your licence key.</p>
 
     <h3>Updating an existing installation</h3>
-    <p>Stop and save any running timer, quit the app, and back up your data folder first. On Windows, unzip the update into a separate folder and replace only <code>WorkforceTimeTracker.exe</code> in the folder you already use. Do not delete the old folder or move to the new one: your history is next to the executable by default. On Mac, replace only the application bundle. If you use a shared folder, leave the shared data and its configuration in place.</p>
+    <p>Stop and save any running timer, quit the app, and back up your data folder first. On Windows, unzip the update into a separate folder and replace only <code>WorkforceTimeTracker.exe</code> in the folder you already use. Do not delete the old folder: your history is next to the executable by default. If you launch a freshly unzipped portable copy from a new folder on the same Windows account, it reconnects to your last-used data folder when still present and writable — keep that original folder to preserve your history. On Mac, replace only the application bundle. If you use a shared folder, leave the shared data and its configuration in place.</p>
     <p>The app checks once when it opens by default. In Settings, turn off <strong>Automatically check for updates when the app opens</strong> to disable automatic checks and installation on this device. You can still check manually from About. Eligible local Windows installations prepare verified updates in the background and install only when you explicitly quit with no active or recoverable timer or unsaved entries. A previous executable is kept for recovery. Mac installation stays manual.</p>
 
     <h3>Data format</h3>
@@ -427,6 +428,14 @@
         <li>Paste the key from your email and click <strong>Activate licence</strong>. Wait for the confirmation.</li>
     </ol>
     <p>Activation happens on your device. It doesn't move or erase your time entries. If a replacement key is rejected, any current licence remains unchanged.</p>
+
+    <h3>If activation does not work</h3>
+    <ul>
+        <li>Copy only the complete key, including both parts separated by a dot. Do not include an email greeting, sign-off, or earlier keys from the conversation.</li>
+        <li>Check the version in the app's <strong>About</strong> window against the <a href="updates.html">latest release</a>. After updating, check the version again in the copy you actually opened.</li>
+        <li>After activation, check that the licence information shows your plan and expiry date, not <strong>Trial mode</strong>. Close and reopen the app to confirm the activation was saved.</li>
+        <li>If it still fails, send support the app version and exact activation message. Do not send time entries, settings files, or a screenshot containing your key. Do not delete your data folder or reset the trial.</li>
+    </ul>
 
     <h3>Expiration and renewal</h3>
     <p>When a subscription expires, a 14-day grace period begins. After the grace period, renew to start new tracking sessions. Viewing, copying, backing up, and exporting your stored time entries (Excel, CSV, and JSON) always remain available, and expiration never deletes your data.</p>

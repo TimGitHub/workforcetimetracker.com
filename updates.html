@@ -150,6 +150,31 @@
 
     <article class="release">
         <div class="release-head">
+            <h2>v1.9.7</h2>
+            <span class="date">December 16, 2026</span>
+            <span class="pill major">Windows + macOS beta</span>
+        </div>
+        <p class="headline">One-click Paste &amp; activate, durable licence backups, lock-safe settings loading, and automatic portable profile reconnection on Windows.</p>
+        <div class="group">
+            <h4 class="improved">Improved</h4>
+            <ul>
+                <li><em>One-click Paste &amp; activate on Windows and macOS.</em> Copy your licence key from email and click <strong>Paste &amp; activate</strong> in the activation dialog. Confirmation immediately displays your plan, organisation, and expiry date.</li>
+                <li><em>Automatic portable profile reconnection on Windows.</em> Opening a freshly unzipped portable copy from a new folder on the same Windows account reconnects to your last-used data folder when still present and writable, keeping your existing time entries and licence intact.</li>
+                <li><em>Durable licence backups.</em> Activating a licence immediately refreshes <code>settings.json.bak</code> and writes a dedicated <code>license.json</code> backup so an interrupted write or temporary file lock cannot revert an activated profile back to trial mode.</li>
+            </ul>
+        </div>
+        <div class="group">
+            <h4 class="fixed">Fixed</h4>
+            <ul>
+                <li>Pasting a licence key together with an email sign-off, nested quote markers, or smart dashes no longer corrupts the signature boundary.</li>
+                <li>Temporarily locked <code>settings.json</code> files now retry with shared read access, avoid creating false <code>.corrupt-*</code> copies, and skip automatic startup or exit overwrites.</li>
+                <li>First-run setup on both Windows and macOS now validates saves atomically, rolls back on failure, and displays an inline error instead of closing with a partially saved profile.</li>
+            </ul>
+        </div>
+    </article>
+
+    <article class="release">
+        <div class="release-head">
             <h2>v1.9.6</h2>
             <span class="date">December 14, 2026</span>
             <span class="pill major">Windows + macOS beta</span>

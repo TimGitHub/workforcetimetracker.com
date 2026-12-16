@@ -1,13 +1,13 @@
 {
-  "version": "1.9.6",
-  "download_url": "https://workforcetimetracker.com/WorkforceTimeTracker_v1.9.6_win-x64.zip",
+  "version": "1.9.7",
+  "download_url": "https://workforcetimetracker.com/WorkforceTimeTracker_v1.9.7_win-x64.zip",
   "windows_update": {
-    "size": 81285064,
-    "sha256": "1394f18486ad2e48fe66d9d86583612044d1d8826027f435980a74448ed971f3",
-    "signature": "WpBdZghtOuZpzMnKnmhXwWk4WoCdJQbtzG3dPiIrhqgfUcI82+/Mx22PABUv6L9gWzKeweHXwiwiZHfkXvmhFkJK8ce+Ue0mPwZrPlxLVh2NtYAVvsKYu3SusfbqouUlbLyIHz2s55ZaBdpH9HW5WyH6g+uhyZXJXko3oFBUz13hdb+5PnTDafM15re95/AIb5xWbPgCr7Cy3hTcMu+O4vCRJcthU0rwUu4HG4Ulo9zj4rtvIYZ/Unu00AUVWcLtKn9T6bcLfzNIeIFj+E77sPNT+G9o4LDhnkflmxJzyErqMb+Ttwxe4XBB55JfAYRDuuAAfZ94fpyEa5YEgBsZx3gH5EPRvRl/bYBEivuFGaP8AERBmPnnS2f9w+MTchFF7i8bcnZoDM1p1+6IOU9j0ewNKHgQrO7cFvsRJ06rWYCNmzYpIrWfw6digc/F2b/6W7yKi3riLCc9o9KCVq5IpIcwFOBvhhuSzeGLncjBuS+fQFh/1U4gPYsWPUo6Q4rL",
-    "expires_utc": "2026-12-28T18:47:47Z"
+    "size": 81290844,
+    "sha256": "cd5aade7fbe96afdc25692ba07d3dfa0b98c5339371fd66e27aa5368ba8c2482",
+    "signature": "b3DdHmSA+K/yI5rf5osB+gmb4zSaLIfTLCJTmlg5p6wA14A1qs5SJVWhU+H974HKdCOWAWNJJ+lgSbbyW86VQPyiGoF7ZuKp4Y4yOkpg4RzA/4QextHf5e8in1TnD7Z371t/6vKfQ3HR2dwTWNfoT/jiatpEnirBhk0qWd4rfKYuqv+BPn8UlOyWRbEIP4KOKe1hT8RMW5CWq30DyFQERLorVr8c2FluY2wnnzEXjUpw4X6wGMGogcB7GcQ5JnpDcteFzlPTlb00/nR38oE5nJwdehI6ysY7iVx8ZofHJI3aaNr/gnThKxtPCU8rfnyxiSynS73LfjSQum7jBvIl85eP/28tTJbQ0/G+9sWBSOMeZH6O4OLyZ3GS7dIz+vZdbJWwFvYh+PmWzzsmjj8EqFdS0u/oLGVA7LDquUqifZSG9jFrAM0DxdztuehvAFbmTni5cH+IbSjDScNcSM6+VGGJEotxlmuaB4Z/aSioubQIdcgtFZC99Cp6cOsuOw9K",
+    "expires_utc": "2026-12-30T19:43:19Z"
   },
   "macos": {
-    "version": "1.9.6"
+    "version": "1.9.7"
   }
 }
