@@ -4,8 +4,8 @@
   "windows_update": {
     "size": 81291115,
     "sha256": "aa44bb637e3b15b4a729bc4b0f9129cf33cc1df576a2ab0a96d55aa7404dbd3a",
-    "signature": "f+69ZOp96UXOvVudz5pp3JhK6ds6iEfxRevQc8o6sOQvnEnjJXL7cPCIw3tOtdPzUhMgOBTVGlzbEVl+D3tzAi+D/dOAFf1Jaxm3JyonimqllLCg50gcxGnA+vNGTwcdX7XKx3kcx98uThl6WbWHS9FJpthcSZzLEAB7/5JWPLJVo1fDCxnXReWgnedyKzkKI5fp9UKxzWqVAXmgkNIuX8FIg2A42WK4/BA/nNPTQSCzd/zZeLxG0nRtA6PCmURL/MGZ9GxDFiT7PX6GWJmRhnqfBJshk7I72qhPrpOufjekYgg6P58mtBEhDmf7fn7aCkN5X4c9Ld3ZzD5Aw5N6g7RdZJW+qADSXq59eR52BVBpmjJxK3gyU6JpnQD1MwcD1W5C+5UBMk5eKDpWG9Y5DtEziGKKUI4xXl3k7HXJWpAgeQzD3YGItrgdNOfKAEOv6eie8thV1xVApcQohCKHwQo/e2pnpSoVJoJ2kG5H3wuCih+HowwMSKeM72dQuYe8",
-    "expires_utc": "2026-12-31T09:15:05Z"
+    "signature": "EB5+4Fh1xh1Z5AfLUewDm1ONZ6jQwMmdHxymOHeqjWHh8SI0OFO1cVQkbeKkWZ6GPHd6vr/AKY/mSZCr3Ok3JerMyfPYuPIN0r7kuaBxa8ahZmlt+YYGOlcbWXyiOziz9roPv5V/wluw4Ylapwot0zlOx5HcFIEmD4rrf5ExAmUMziFnaelRwHzp8bjYkciIoTqqXL8+vPbjHpuY3Dj9P++zwfhd0I5DJ7SfPrNhH4/TqOYMl6P3qcGENFy5MYQX1O+JXDD4JzrJPANwe45QRcaDx4YKGLMV5GryB36PL37bCGCaT5yw+Uq35W8qwui5526X0UeH1KXz+raWmXxOiNg6+vFgkrxNFLO6jY+QMo79g+rCkBAd31TIIO5IcyewO6xgVS++OpaUKBVXEmUH2XOUARVjG8qZwnru9JaAKlLhiTju0A1uRn6SR+xGkZLKpA0/HAkDqNeq3xyHVTSDKx3ETLzWCqj2xcqjMJjtz7bft1juWhC3fzgLSw+46udn",
+    "expires_utc": "2026-12-31T09:25:33Z"
   },
   "macos": {
     "version": "1.9.8"
